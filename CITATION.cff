@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the associated article."
+title: "C8SX spacer model: sulfonate–polymethine interlocks and spacer-length torsion scan in the C8S3 nanotube lattice"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Caram
+    given-names: Justin R.
+    affiliation: "Department of Chemistry and Biochemistry, University of California, Los Angeles"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+keywords:
+  - J-aggregate
+  - cyanine
+  - light-harvesting nanotube
+  - cryo-EM
+  - conformational scan
+references:
+  - type: article
+    title: "Near-Atomic-Resolution Structure of J-Aggregated Helical Light-Harvesting Nanotubes"
+    authors:
+      - family-names: Deshmukh
+        given-names: Arundhati P.
+      - family-names: Zheng
+        given-names: Weili
+      - family-names: Chuang
+        given-names: Chern
+      - family-names: Bailey
+        given-names: Austin D.
+      - family-names: Williams
+        given-names: Jillian A.
+      - family-names: Sletten
+        given-names: Ellen M.
+      - family-names: Egelman
+        given-names: Edward H.
+      - family-names: Caram
+        given-names: Justin R.
+    journal: "Nature Chemistry"
+    year: 2024
+    volume: 16
+    start: 800
+    end: 808
+    doi: "10.1038/s41557-023-01432-6"

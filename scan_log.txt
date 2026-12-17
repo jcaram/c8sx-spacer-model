@@ -1,0 +1,7 @@
+n=2: 15 starts, 5 lattice-compatible, 0 s
+n=3: 45 starts, 18 lattice-compatible, 1 s
+n=4: 135 starts, 55 lattice-compatible, 2 s
+n=5: 405 starts, 169 lattice-compatible, 7 s
+n=6: 1215 starts, 411 lattice-compatible, 24 s
+n=7: 3645 starts, 1332 lattice-compatible, 89 s
+n=8: 10935 starts, 3439 lattice-compatible, 313 s
