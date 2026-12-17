@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Cryo-EM coordinates are published with Deshmukh et al., Nat. Chem. 2024 (Supplementary Data 1); do not commit them here
+*.pdb
+*.cif
