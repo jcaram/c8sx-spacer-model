@@ -2,7 +2,7 @@
 
 Code and data for the spacer-length model in
 
-> Bailey, Williams, Kuang, Liu, Deshmukh, Sletten, Caram. *Electrostatic Interactions Control Extended Morphology of Cyanine J-aggregate Nanotubes*. Submitted to *Chemistry – A European Journal* (2026).
+> Bailey, Williams, Kuang, Liu, Deshmukh, Sletten, Caram. *Electrostatic Interactions Control Extended Morphology of Cyanine J-aggregate Nanotubes*. Manuscript in preparation (2026).
 
 The model asks whether the sulfonate–polymethine "interlock" seen in the cryo-EM structure of C8S3 light-harvesting nanotubes could still form when the sulfoalkyl spacer is shortened or lengthened (C8S2–C8S8), and at what cost in conformational strain. It is described in SI Section 5 of the paper and produces main-text Figure 6, SI Figure S3 and SI Table S1.
 
